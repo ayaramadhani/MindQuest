@@ -123,12 +123,235 @@
 <main class="mq-main">
 
   <!-- View 1: Home Page -->
-  <section
-    id="home-view"
-    class="mq-view"
-    aria-labelledby="home-title"
-    hidden>
+  
+<section
+  id="home-view"
+  class="mq-view"
+  aria-labelledby="home-title">
+
+  <!-- HERO SECTION -->
+  <section class="home-hero" aria-labelledby="home-title">
+
+    <div class="home-hero-copy">
+
+      <p class="home-eyebrow">
+        <span aria-hidden="true">✦</span>
+        RUANG KECIL UNTUK MENGENAL DIRI
+      </p>
+
+      <h1 id="home-title">
+        Kenali dirimu.
+        <span>Tumbuh dengan caramu.</span>
+      </h1>
+
+      <p class="home-hero-description">
+        Setiap orang punya cerita dan perjalanan yang berbeda.
+        MindQuest hadir untuk menemanimu mengenal diri,
+        memahami perasaan, dan bertumbuh melalui langkah-langkah kecil.
+      </p>
+
+      <div class="home-hero-actions">
+
+        <button
+          class="home-primary-action mq-btn mq-btn-primary btn btn--primary"
+          type="button"
+          data-view="quiz">
+          Mulai Menjelajah
+          <span aria-hidden="true">→</span>
+        </button>
+
+        <span class="home-hero-caption">
+          Tidak perlu akun. Mulai dari dirimu sendiri.
+        </span>
+
+      </div>
+    </div>
+
+    <!-- ILUSTRASI HERO -->
+    <div class="home-hero-visual" aria-hidden="true">
+
+      <div class="home-visual-orbit home-visual-orbit--outer"></div>
+      <div class="home-visual-orbit home-visual-orbit--inner"></div>
+
+      <div class="home-visual-sparkle home-visual-sparkle--one">✦</div>
+      <div class="home-visual-sparkle home-visual-sparkle--two">✧</div>
+
+      <div class="home-visual-card">
+
+        <div class="home-visual-card-top">
+          <span class="home-visual-icon">✿</span>
+          <span class="home-visual-tag">A LITTLE SPACE FOR YOU</span>
+        </div>
+
+        <p class="home-visual-quote">
+          "Pelan-pelan, kamu sedang mengenal dirimu."
+        </p>
+
+        <div class="home-visual-divider"></div>
+
+        <div class="home-visual-bottom">
+          <span>Grow at your own pace</span>
+          <span class="home-visual-leaf">
+            <img src="assets/icons/icon-sprout.png" alt="">
+          </span>
+        </div>
+
+      </div>
+    </div>
+
   </section>
+
+  <!-- FEATURE SECTION -->
+  <section class="home-features" aria-labelledby="home-features-title">
+
+    <div class="home-section-heading">
+
+      <div>
+        <p class="home-eyebrow">JELAJAHI MINDQUEST</p>
+
+        <h2 id="home-features-title">
+          Temukan ruang yang kamu butuhkan.
+        </h2>
+      </div>
+
+      <p class="home-section-description">
+        Mulai perjalanan mengenal dirimu melalui berbagai
+        pengalaman sederhana yang tersedia di MindQuest.
+      </p>
+
+    </div>
+
+    <div class="home-grid">
+
+      <a class="home-card mq-card card"
+         href="#quiz"
+         data-view="quiz"
+         aria-label="Kuis Kepribadian: Mulai kuis">
+
+        <div class="home-card-top">
+          <span class="home-card-icon" aria-hidden="true">
+            <img src="assets/icons/icon_quiz.png" alt="">
+          </span>
+          <span class="home-card-arrow" aria-hidden="true">↗</span>
+        </div>
+
+        <div class="home-card-content">
+          <p class="home-card-label">KENALI DIRI</p>
+          <h3>Kuis Kepribadian</h3>
+          <p class="home-card-description">
+            Kenali kecenderungan dirimu melalui 16 pertanyaan sederhana.
+          </p>
+        </div>
+
+        <span class="home-card-action">
+          Mulai kuis <span aria-hidden="true">→</span>
+        </span>
+      </a>
+
+      <a class="home-card mq-card card"
+         href="#results"
+         data-view="results"
+         aria-label="Hasil Kepribadian: Lihat hasil">
+
+        <div class="home-card-top">
+          <span class="home-card-icon" aria-hidden="true">
+            <img src="assets/icons/icon_hasil.png" alt="">
+          </span>
+          <span class="home-card-arrow" aria-hidden="true">↗</span>
+        </div>
+
+        <div class="home-card-content">
+          <p class="home-card-label">PAHAMI DIRI</p>
+          <h3>Hasil Kepribadian</h3>
+          <p class="home-card-description">
+            Temukan kategori dominan, kekuatan, dan saran pengembangan diri.
+          </p>
+        </div>
+
+        <span class="home-card-action">
+          Lihat hasil <span aria-hidden="true">→</span>
+        </span>
+      </a>
+
+      <a class="home-card mq-card card"
+         href="#mood"
+         data-view="mood"
+         aria-label="Mood Tracker: Catat mood">
+
+        <div class="home-card-top">
+          <span class="home-card-icon" aria-hidden="true">
+            <img src="assets/icons/icon_mood.png" alt="">
+          </span>
+          <span class="home-card-arrow" aria-hidden="true">↗</span>
+        </div>
+
+        <div class="home-card-content">
+          <p class="home-card-label">SADARI PERASAAN</p>
+          <h3>Mood Tracker</h3>
+          <p class="home-card-description">
+            Catat suasana hatimu dan kenali perubahan perasaan setiap hari.
+          </p>
+        </div>
+
+        <span class="home-card-action">
+          Catat mood <span aria-hidden="true">→</span>
+        </span>
+      </a>
+
+      <a class="home-card mq-card card"
+         href="#challenge"
+         data-view="challenge"
+         aria-label="Tantangan Kecil: Lihat tantangan">
+
+        <div class="home-card-top">
+          <span class="home-card-icon" aria-hidden="true">
+            <img src="assets/icons/icon_challenge.png" alt="">
+          </span>
+          <span class="home-card-arrow" aria-hidden="true">↗</span>
+        </div>
+
+        <div class="home-card-content">
+          <p class="home-card-label">BERTUMBUH</p>
+          <h3>Tantangan Kecil</h3>
+          <p class="home-card-description">
+            Lakukan aktivitas sederhana untuk mengembangkan dirimu.
+          </p>
+        </div>
+
+        <span class="home-card-action">
+          Lihat tantangan <span aria-hidden="true">→</span>
+        </span>
+      </a>
+
+      <a class="home-card mq-card card"
+         href="#audio"
+         data-view="audio"
+         aria-label="Audio Relaksasi: Dengarkan audio">
+
+        <div class="home-card-top">
+          <span class="home-card-icon" aria-hidden="true">
+            <img src="assets/icons/icon_audio.png" alt="">
+          </span>
+          <span class="home-card-arrow" aria-hidden="true">↗</span>
+        </div>
+
+        <div class="home-card-content">
+          <p class="home-card-label">AMBIL JEDA</p>
+          <h3>Audio Relaksasi</h3>
+          <p class="home-card-description">
+            Nikmati audio yang menenangkan untuk menemani waktu istirahatmu.
+          </p>
+        </div>
+
+        <span class="home-card-action">
+          Dengarkan audio <span aria-hidden="true">→</span>
+        </span>
+      </a>
+
+    </div>
+  </section>
+
+</section>
 
   <!-- View 2: Personality Quiz -->
   <section
@@ -176,7 +399,6 @@
   <footer class="mq-footer">
     <div class="mq-container mq-footer-inner">
       <p class="mq-footer-brand"><strong>MindQuest</strong> Ruang Eksplorasi Diri &amp; Self-Care Interaktif</p>
-      <br /> 
       <p class="mq-footer-note">
         Catatan: Seluruh konten dan hasil kuis bersifat hiburan serta refleksi diri, bukan alat diagnosis psikologis maupun medis.
       </p>
